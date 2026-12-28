@@ -1,0 +1,4 @@
+interface:
+  display_name: "Templar Research"
+  short_description: "Find original papers and verify Templar research claims"
+  default_prompt: "Use $templar-research to find the primary source for a Templar training result and explain the experimental limits."

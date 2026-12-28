@@ -1,38 +1,40 @@
-# Basilica Skills
+# Templar agent skills
 
-Agent skills for using Basilica from AI coding tools.
+[Templar](https://www.tplr.ai/) is a research lab and infrastructure company.
+We build the primitives that connect machines across the internet to train and serve AI.
 
-This public distribution is generated from `packages/skills/` in the
-[Basilica development monorepo](https://github.com/one-covenant/basilica-backend).
-Public issues and proposed patches remain welcome here; maintainers carry
-accepted changes into the monorepo before regenerating the distribution.
-The CLI installation URL remains unchanged.
+| Skill | When to use it |
+| --- | --- |
+| [templar-getting-started](skills/templar-getting-started/SKILL.md) | Choose between compute, training and inference. Estimate the cost of a GPU rental before spending anything. |
+| [templar-research](skills/templar-research/SKILL.md) | Trace an experimental result to its paper or technical report and check what the authors measured. |
+| [use-basilica](skills/use-basilica/SKILL.md) | Operate Templar with the `tplr` CLI or Python SDK. Check current offers, run workloads and clean up resources. |
 
-## Install
+## Install a skill
 
-Install the Basilica CLI, then install skills:
+With Node.js and [the skills CLI](https://skills.sh/docs/cli), list the available skills and install the one you want.
 
 ```bash
-basilica skills install
+npx skills add templar-labs/basilica-skills --list
+npx skills add templar-labs/basilica-skills --skill templar-getting-started
 ```
 
-## Repository Format
+Substitute `templar-research` or `use-basilica` to install another skill. The
+first two guides work with public sources. Account operations can require
+sign-in, and provisioning resources incurs charges.
 
-Each directory under `skills/` containing a `SKILL.md` file is an installable
-skill:
+If you already have the [Templar CLI](https://docs.tplr.ai/introduction/installation),
+`tplr skills install` installs only the `use-basilica` operations guide.
+Its original name keeps existing installations working. Use `npx skills add`
+above for the onboarding and research guides.
 
-```text
-basilica-skills/
-  README.md
-  AGENTS.md
-  skills/
-    use-basilica/
-      SKILL.md
-```
+## Try it
 
-Root files are repository metadata. The Basilica CLI installer ignores root
-files and installs only curated directories under `skills/`.
+- “I already have model weights and want an HTTPS endpoint. What access do I need?”
+- “I have a quote for four GPUs at $12 per hour in total. What would 90 minutes cost?”
+- “Did PULSE reduce total training time or the data needed to synchronize weights?”
 
-## Skills
+## Contributing
 
-- `use-basilica`: route-first Basilica operations guide for the CLI and Python SDK.
+This repository distributes the `packages/skills/` component of Templar's
+development monorepo. Public issues and patches are welcome here. Maintainers
+carry accepted changes into the source before refreshing this mirror.

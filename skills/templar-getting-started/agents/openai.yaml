@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get started with Templar"
+  short_description: "Choose a Templar service and estimate GPU rental costs"
+  default_prompt: "Use $templar-getting-started to choose a Templar service for my workload and explain the first steps before I spend anything."

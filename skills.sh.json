@@ -1,0 +1,15 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Explore Templar",
+      "description": "Choose a service, estimate rental costs or trace research findings to their sources.",
+      "skills": ["templar-getting-started", "templar-research"]
+    },
+    {
+      "title": "Run workloads",
+      "description": "Use the Templar CLI and Python SDK to manage compute, training and inference.",
+      "skills": ["use-basilica"]
+    }
+  ]
+}

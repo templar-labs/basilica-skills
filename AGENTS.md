@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository contains public, user-installable Basilica agent skills.
+This repository contains public, user-installable Templar agent skills.
 
 ## Structure
 
@@ -13,11 +13,15 @@ This repository contains public, user-installable Basilica agent skills.
 
 - Keep skills user-facing and product-facing.
 - Do not include internal developer-only workflow notes.
-- Prefer current `basilica` CLI commands and flags over stale examples.
+- Prefer current `tplr` CLI commands and flags over stale examples.
 - Call out cost-bearing actions clearly.
 - Include cleanup guidance for commands that create resources.
-- Link to official Basilica docs for longer workflows instead of duplicating them.
+- Link to official Templar docs for longer workflows instead of duplicating them.
 
 ## Current Skills
 
-- `use-basilica`: route-first Basilica operations guide for the CLI and Python SDK.
+- `templar-getting-started` covers product choice, access and GPU rental estimates.
+- `templar-research` finds original publications and checks experimental claims.
+- `use-basilica` covers operations with the Templar CLI and Python SDK. Preserve this directory name for the CLI installer.
+
+Keep the skill names in `skills.sh.json` aligned with the installable directories.
