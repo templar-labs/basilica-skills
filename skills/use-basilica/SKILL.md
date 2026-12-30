@@ -143,7 +143,7 @@ Crypto deposits are no longer accepted. Never tell a user to send funds to an ol
 address, including one issued earlier: it will not be credited automatically.
 
 Buy credits with a card using `tplr fund --usd <amount>` (whole US dollars,
-$10 to $5,000). It opens a Stripe checkout page and waits for the payment. For
+$5 to $5,000). It opens a Stripe checkout page and waits for the payment. For
 automation, `tplr --json fund --usd <amount>` or SDK
 `create_card_purchase(<amount>)` returns a `checkout_url`; give it to the user
 to pay, and never enter card details for them. This is a cost-bearing action:
@@ -533,7 +533,7 @@ for deployment in client.list():
 
 ## Agent Skills Maintenance
 
-Install or update Templar agent skills:
+Install or update Templar Skills.
 
 ```bash
 tplr skills install

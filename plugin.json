@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "templar",
+  "displayName": "Templar Skills",
+  "version": "1.0.0",
+  "description": "Explore Templar research, plan distributed training and inference, estimate GPU rental costs and operate workloads with the Templar CLI or Python SDK.",
+  "author": {
+    "name": "Templar Labs"
+  },
+  "homepage": "https://www.tplr.ai/",
+  "repository": "https://github.com/templar-labs/templar-skills"
+}
